@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1782550738590-nj0vt",
+    "url": "http://localhost:3000/api/users",
+    "method": "GET",
+    "status": 200,
+    "statusText": "OK",
+    "duration": 172,
+    "timestamp": "2026-06-27T08:58:58.590Z",
+    "requestHeaders": {},
+    "responseHeaders": {
+      "cache-control": "no-store",
+      "connection": "keep-alive",
+      "content-type": "application/json",
+      "date": "Sat, 27 Jun 2026 08:58:58 GMT",
+      "keep-alive": "timeout=5",
+      "transfer-encoding": "chunked",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "x-rendered-on": "server"
+    },
+    "responseSize": 437,
+    "responseBody": "{\"source\":\"SERVER\",\"timestamp\":\"2026-06-27T08:58:58.588Z\",\"count\":5,\"data\":[{\"id\":1,\"name\":\"Ada Lovelace\",\"role\":\"Engineer\",\"joined\":\"2023-01-15\"},{\"id\":2,\"name\":\"Grace Hopper\",\"role\":\"Architect\",\"joined\":\"2023-03-22\"},{\"id\":3,\"name\":\"Alan Turing\",\"role\":\"Researcher\",\"joined\":\"2023-06-10\"},{\"id\":4,\"name\":\"Linus Torvalds\",\"role\":\"Engineer\",\"joined\":\"2024-01-03\"},{\"id\":5,\"name\":\"Margaret Hamilton\",\"role\":\"Lead\",\"joined\":\"2024-02-28\"}]}",
+    "initiator": "UsersPage → getUsers()",
+    "cached": false
+  }
+]
